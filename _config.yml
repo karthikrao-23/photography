@@ -1,16 +1,16 @@
 # Base configs
-baseurl: "https://goonerboy49.github.io/photography"
+baseurl: "https://karthikrao-23.github.io/photography"
 image_fulls_loc: "/images/fulls"
 image_thumbs_loc: "/images/thumbs"
 google_analytics: "UA-46465113-2"
 
 # UI configs
-title: "Photography by Goonerboy49"
+title: "Photography by karthikrao"
 subtitle: "Private photography site"
-author: "Goonerboy49"
+author: "karthikrao"
 header:
  title: "Photography"
- subtitle: "by Goonerboy49"
+ subtitle: "by karthikrao"
 footer:
  name: "Hey there"
  bio: "Biking, photography, coding, eating, husband, dad in no particular order."
